@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Battle for Wesnoth 1.0 Release Notes\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-01 10:07-0600\n"
+"POT-Creation-Date: 2026-12-25 11:05-0600\n"
 "PO-Revision-Date: 2009-03-21 19:57+0100\n"
 "Last-Translator: Kess Vargavind <vargavind@gmail.com>\n"
 "Language-Team: Swedish\n"
@@ -44,7 +44,7 @@ msgstr ""
 #. type: Content of: <html><body><div><div><div><p>
 #: template.html:29
 msgid ""
-"<i>November 2026.</i> The development team is proud to present version 1.20 "
+"<i>January 2027.</i> The development team is proud to present version 1.20 "
 "of <cite><a href=\"/\">The&nbsp;Battle&nbsp;for&nbsp;Wesnoth</a></cite>!"
 msgstr ""
 
@@ -508,8 +508,8 @@ msgstr ""
 #. type: Content of: <html><body><div><div><div>
 #: template.html:160
 msgid ""
-"Copyright &#169; 2003&#8211;2026 by <a rel=\"author\" href=\"https://wiki."
-"wesnoth.org/Project\">The Battle for Wesnoth Project</a>"
+"Copyright &#169; 2003&#8211;2026 by <a rel=\"author\" href=\"https://"
+"wiki.wesnoth.org/Project\">The Battle for Wesnoth Project</a>"
 msgstr ""
 
 #. type: Content of: <html><body><div><div><div>
@@ -560,8 +560,8 @@ msgstr ""
 #~ "downloadicon-apple\" aria-hidden=\"true\"></i><span class=\"os\"></span> "
 #~ "<span class=\"size\"></span></a>"
 #~ msgstr ""
-#~ "<strong> <a href='http://downloads.sourceforge.net/wesnoth/Wesnoth_1.6a."
-#~ "dmg?download'>Wesnoth för Mac OS X</a> </strong>"
+#~ "<strong> <a href='http://downloads.sourceforge.net/wesnoth/"
+#~ "Wesnoth_1.6a.dmg?download'>Wesnoth för Mac OS X</a> </strong>"
 
 # type: Content of: <html><body><div><div><div><ul><li>
 #, fuzzy
@@ -570,8 +570,8 @@ msgstr ""
 #~ "class=\"downloadicon downloadicon-linux\" aria-hidden=\"true\"></i><span "
 #~ "class=\"os\"></span></a>"
 #~ msgstr ""
-#~ "<strong> <a href='http://downloads.sourceforge.net/wesnoth/Wesnoth_1.6a."
-#~ "dmg?download'>Wesnoth för Mac OS X</a> </strong>"
+#~ "<strong> <a href='http://downloads.sourceforge.net/wesnoth/"
+#~ "Wesnoth_1.6a.dmg?download'>Wesnoth för Mac OS X</a> </strong>"
 
 # type: Content of: <html><body><div><div><div><ul><li>
 #, fuzzy
@@ -581,8 +581,8 @@ msgstr ""
 #~ "downloadicon-src\" aria-hidden=\"true\"></i><span class=\"os\"></span> "
 #~ "<span class=\"size\"></span></a>"
 #~ msgstr ""
-#~ "<strong> <a href='http://downloads.sourceforge.net/wesnoth/wesnoth-1.6a."
-#~ "tar.bz2?download'>Källkod</a> </strong>"
+#~ "<strong> <a href='http://downloads.sourceforge.net/wesnoth/"
+#~ "wesnoth-1.6a.tar.bz2?download'>Källkod</a> </strong>"
 
 # type: Content of: <html><body><div><div><div><h4>
 #~ msgid "General"
@@ -739,18 +739,19 @@ msgstr ""
 #~ "game AI as your commander for an allied side, setting its objectives as "
 #~ "you like. Search for this hidden feature by right-clicking on your allied "
 #~ "commanders during scenario 7.  This campaign was imported from the <a "
-#~ "href=\"http://www.wesnoth.org/forum/viewtopic.php?f=8&amp;"
-#~ "t=21413\">Wesnoth-UMC-Dev project</a>, where it spent a few months being "
-#~ "adapted for mainline."
+#~ "href=\"http://www.wesnoth.org/forum/viewtopic.php?"
+#~ "f=8&amp;t=21413\">Wesnoth-UMC-Dev project</a>, where it spent a few "
+#~ "months being adapted for mainline."
 #~ msgstr ""
 #~ "<em>Legenden om Wesmere</em> är en ny officiell kampanj som använder "
 #~ "flera nya spelfunktioner, till exempel möjligheten att i ett scenario "
 #~ "använda spelets AI som befälhavare för en allierad sida, med mål som du "
 #~ "själv bestämmer. Du kan använda denna dolda funktion genom att "
 #~ "högerklicka på dina allierade befälhavare i scenario nummer 7. Den här "
-#~ "kampanjen är tagen från <a href=\"http://www.wesnoth.org/forum/viewtopic."
-#~ "php?f=8&amp;t=21413\">Wesnoth-UMC-Dev-projektet</a>, där den utvecklades "
-#~ "under några månader för inkludering bland de officiella kampanjerna."
+#~ "kampanjen är tagen från <a href=\"http://www.wesnoth.org/forum/"
+#~ "viewtopic.php?f=8&amp;t=21413\">Wesnoth-UMC-Dev-projektet</a>, där den "
+#~ "utvecklades under några månader för inkludering bland de officiella "
+#~ "kampanjerna."
 
 # type: Content of: <html><body><div><div><div><p>
 #~ msgid ""

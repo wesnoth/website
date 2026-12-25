@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: es\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-25 18:00-0500\n"
+"POT-Creation-Date: 2026-12-25 11:05-0600\n"
 "PO-Revision-Date: 2026-10-29 13:55-0300\n"
 "Last-Translator: Sebas38760 <sebas38760@gmail.com>\n"
 "Language-Team: Spanish <i18n@wesnoth.org>\n"
@@ -46,8 +46,13 @@ msgstr "<span id=\"branding-sub\">Actualización Las Extenciones Azules</span>"
 
 #. type: Content of: <html><body><div><div><div><p>
 #: template.html:29
+#, fuzzy
+#| msgid ""
+#| "<i>November 2026.</i> The development team is proud to present version "
+#| "1.20 of <cite><a href=\"/\">The&nbsp;Battle&nbsp;for&nbsp;Wesnoth</a></"
+#| "cite>!"
 msgid ""
-"<i>November 2026.</i> The development team is proud to present version 1.20 "
+"<i>January 2027.</i> The development team is proud to present version 1.20 "
 "of <cite><a href=\"/\">The&nbsp;Battle&nbsp;for&nbsp;Wesnoth</a></cite>!"
 msgstr ""
 "<i>Noviembre de 2026.</i> El equipo de desarrollo tiene el orgullo de "
@@ -121,8 +126,8 @@ msgstr "<a href=\"images/start-2.jpg\">"
 
 #. type: Attribute 'alt' of: <html><body><div><div><div><a><img>
 #: template.html:65
-msgid "Celes theme screenshot"
-msgstr "Captura de pantalla del tema Celes"
+msgid "Main menu screenshot"
+msgstr "Captura de pantalla del menú principal"
 
 # type: Content of: <html><body><div><div><div>
 #. type: Content of: <html><body><div><div><div>
@@ -188,8 +193,8 @@ msgstr "<a href=\"images/start-1.png\">"
 
 #. type: Attribute 'alt' of: <html><body><div><div><div><a><img>
 #: template.html:72
-msgid "Main menu screenshot"
-msgstr "Captura de pantalla del menú principal"
+msgid "Celes theme screenshot"
+msgstr "Captura de pantalla del tema Celes"
 
 # type: Content of: <html><body><div><div><div><h4>
 #. type: Content of: <html><body><div><div><h4>
@@ -325,15 +330,16 @@ msgid ""
 "will be updated more frequently with unit balance changes between 1.20 and "
 "1.22."
 msgstr ""
-"El modo multijugador en línea también tuvo tantos cambios con la adición de un <a "
-"href=\"https://tournament.wesnoth.org/\">sitio web oficial de torneos y modo "
-"ranked</a> donde los jugadores pueden competir en torneos individuales, por "
-"Elo en el sistema de ranking, enviar desafíos a jugadores individuales y "
-"mucho más. En apoyo a esto, ahora hay colas en el vestíbulo en línea a las "
-"que los jugadores pueden unirse y que iniciarán automáticamente una partida "
-"una vez que haya suficientes jugadores, así como un complemento oficial "
-"planificado <cite>Era Ranked</cite> que se actualizará con más frecuencia "
-"con cambios de equilibrio de unidades entre 1.20 y 1.22."
+"El modo multijugador en línea también tuvo tantos cambios con la adición de "
+"un <a href=\"https://tournament.wesnoth.org/\">sitio web oficial de torneos "
+"y modo ranked</a> donde los jugadores pueden competir en torneos "
+"individuales, por Elo en el sistema de ranking, enviar desafíos a jugadores "
+"individuales y mucho más. En apoyo a esto, ahora hay colas en el vestíbulo "
+"en línea a las que los jugadores pueden unirse y que iniciarán "
+"automáticamente una partida una vez que haya suficientes jugadores, así como "
+"un complemento oficial planificado <cite>Era Ranked</cite> que se "
+"actualizará con más frecuencia con cambios de equilibrio de unidades entre "
+"1.20 y 1.22."
 
 #. type: Content of: <html><body><div><div><p>
 #: template.html:98

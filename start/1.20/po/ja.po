@@ -11,7 +11,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2026-11-01 10:07-0600\n"
+"POT-Creation-Date: 2026-12-25 11:05-0600\n"
 "PO-Revision-Date: 2024-03-02 02:37+0000\n"
 "Last-Translator: RatArmy, 2024\n"
 "Language-Team: Japanese (https://app.transifex.com/wesnoth-jp/teams/60513/"
@@ -57,11 +57,12 @@ msgstr "<span id=\"branding-sub\">Draconic Invasions Update</span>"
 #| "<i>March 2024.</i> The development team is proud to present version 1.18 "
 #| "of <cite><a href=\"/\">The&nbsp;Battle&nbsp;for&nbsp;Wesnoth</a></cite>!"
 msgid ""
-"<i>November 2026.</i> The development team is proud to present version 1.20 "
+"<i>January 2027.</i> The development team is proud to present version 1.20 "
 "of <cite><a href=\"/\">The&nbsp;Battle&nbsp;for&nbsp;Wesnoth</a></cite>!"
 msgstr ""
-"<i>2024年3月、</i>開発チームは<cite><a href=\"/\">The&nbsp;Battle&nbsp;"
-"for&nbsp;Wesnoth</a></cite>バージョン1.18を自信を持ってお届けします！"
+"<i>2024年3月、</i>開発チームは<cite><a href=\"/"
+"\">The&nbsp;Battle&nbsp;for&nbsp;Wesnoth</a></cite>バージョン1.18を自信を持っ"
+"てお届けします！"
 
 #. type: Content of: <html><body><div><div><div><p>
 #: template.html:31
@@ -427,8 +428,8 @@ msgid ""
 "<a href=\"https://forums.wesnoth.org/viewforum.php?f=14\">Produce</a> new "
 "music tracks and sound effects"
 msgstr ""
-"ミュージックトラックとサウンドエフェクトの<a href=\"https://forums.wesnoth."
-"org/viewforum.php?f=14\">制作</a>"
+"ミュージックトラックとサウンドエフェクトの<a href=\"https://"
+"forums.wesnoth.org/viewforum.php?f=14\">制作</a>"
 
 #. type: Content of: <html><body><div><div><ul><li>
 #: template.html:127
@@ -519,14 +520,14 @@ msgstr ""
 #: template.html:160
 #, fuzzy
 #| msgid ""
-#| "Copyright &#169; 2003&#8211;2024 by <a rel=\"author\" href=\"https://wiki."
-#| "wesnoth.org/Project\">The Battle for Wesnoth Project</a>"
+#| "Copyright &#169; 2003&#8211;2024 by <a rel=\"author\" href=\"https://"
+#| "wiki.wesnoth.org/Project\">The Battle for Wesnoth Project</a>"
 msgid ""
-"Copyright &#169; 2003&#8211;2026 by <a rel=\"author\" href=\"https://wiki."
-"wesnoth.org/Project\">The Battle for Wesnoth Project</a>"
+"Copyright &#169; 2003&#8211;2026 by <a rel=\"author\" href=\"https://"
+"wiki.wesnoth.org/Project\">The Battle for Wesnoth Project</a>"
 msgstr ""
-"Copyright &#169; 2003&#8211;2024 by <a rel=\"author\" href=\"https://wiki."
-"wesnoth.org/Project\">The Battle for Wesnoth Project</a>"
+"Copyright &#169; 2003&#8211;2024 by <a rel=\"author\" href=\"https://"
+"wiki.wesnoth.org/Project\">The Battle for Wesnoth Project</a>"
 
 #. type: Content of: <html><body><div><div><div>
 #: template.html:161

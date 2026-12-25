@@ -7,7 +7,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"POT-Creation-Date: 2026-11-01 10:07-0600\n"
+"POT-Creation-Date: 2026-12-25 11:05-0600\n"
 "PO-Revision-Date: 2008-03-05 18:50+0800\n"
 "Last-Translator: Joset Anthony Zamora <eradicus_kee@yahoo.ca>\n"
 "Language-Team:  <LL@li.org>\n"
@@ -44,7 +44,7 @@ msgstr ""
 #. type: Content of: <html><body><div><div><div><p>
 #: template.html:29
 msgid ""
-"<i>November 2026.</i> The development team is proud to present version 1.20 "
+"<i>January 2027.</i> The development team is proud to present version 1.20 "
 "of <cite><a href=\"/\">The&nbsp;Battle&nbsp;for&nbsp;Wesnoth</a></cite>!"
 msgstr ""
 
@@ -504,8 +504,8 @@ msgstr ""
 #. type: Content of: <html><body><div><div><div>
 #: template.html:160
 msgid ""
-"Copyright &#169; 2003&#8211;2026 by <a rel=\"author\" href=\"https://wiki."
-"wesnoth.org/Project\">The Battle for Wesnoth Project</a>"
+"Copyright &#169; 2003&#8211;2026 by <a rel=\"author\" href=\"https://"
+"wiki.wesnoth.org/Project\">The Battle for Wesnoth Project</a>"
 msgstr ""
 
 #. type: Content of: <html><body><div><div><div>
@@ -577,8 +577,8 @@ msgstr ""
 #~ "downloadicon-src\" aria-hidden=\"true\"></i><span class=\"os\"></span> "
 #~ "<span class=\"size\"></span></a>"
 #~ msgstr ""
-#~ "<strong> <a href='http://downloads.sourceforge.net/wesnoth/wesnoth-1.4."
-#~ "tar.gz?download'>Source code</a> </strong>"
+#~ "<strong> <a href='http://downloads.sourceforge.net/wesnoth/"
+#~ "wesnoth-1.4.tar.gz?download'>Source code</a> </strong>"
 
 # type: Content of: <html><body><div><div><div><div><div><a>
 #, fuzzy
@@ -611,14 +611,14 @@ msgstr ""
 #~ "operating systems on our wiki. Ready-to-install packages are available "
 #~ "for Microsoft Windows, Apple macOS, and GNU/Linux."
 #~ msgstr ""
-#~ "Ang Battle for Wesnoth ay idinesenyo sa ilalim ng <a href='http://www.gnu."
-#~ "org/copyleft/gpl.html'>GNU General Public License</a> (GPL). Ang mga "
-#~ "source code ay maaaring kunin sa <a href='//www.wesnoth.org'>wesnoth.org</"
-#~ "a> kung saan din makikita ang mga direksyon para <a href='http://wesnoth."
-#~ "org/wiki/CompilingWesnoth'>makabuo galing sa source</a> sa anu mang "
-#~ "operating systems. May mga \"Ready-to-go\" pakete na maaari ring kunin "
-#~ "para sa mga popular na operating systems, katulad ng Linux, Windows, at "
-#~ "Mac OS X."
+#~ "Ang Battle for Wesnoth ay idinesenyo sa ilalim ng <a href='http://"
+#~ "www.gnu.org/copyleft/gpl.html'>GNU General Public License</a> (GPL). Ang "
+#~ "mga source code ay maaaring kunin sa <a href='//"
+#~ "www.wesnoth.org'>wesnoth.org</a> kung saan din makikita ang mga direksyon "
+#~ "para <a href='http://wesnoth.org/wiki/CompilingWesnoth'>makabuo galing sa "
+#~ "source</a> sa anu mang operating systems. May mga \"Ready-to-go\" pakete "
+#~ "na maaari ring kunin para sa mga popular na operating systems, katulad ng "
+#~ "Linux, Windows, at Mac OS X."
 
 # type: Content of: <html><body><div><div><div><p>
 #, fuzzy
@@ -695,8 +695,8 @@ msgstr ""
 #~ "<em>March 8,2008</em>. Ipinagmamalaki ng grupo ng Battle for Wesnoth ang "
 #~ "bersyon ng lathalang 1.4 ng <em>Battle for Wesnoth</em>, na  isang "
 #~ "estratehiko at pantasyang laro na may elementong role-playing. Ang laro "
-#~ "ay batay sa kada turno ng bawat kalahok.  Ito ay <a href='http://www.gnu."
-#~ "org/philosophy/philosophy.html'> libre </a> at makukuha <a "
+#~ "ay batay sa kada turno ng bawat kalahok.  Ito ay <a href='http://"
+#~ "www.gnu.org/philosophy/philosophy.html'> libre </a> at makukuha <a "
 #~ "href='#download'>dito</a> na may iba't ibang bersyon para sa Windows, Mac "
 #~ "OS X, at iba pang GNU/Linux OS."
 

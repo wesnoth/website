@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-01 10:07-0600\n"
+"POT-Creation-Date: 2026-12-25 11:05-0600\n"
 "PO-Revision-Date: 2009-03-22 15:23+0100\n"
 "Last-Translator: none\n"
 "Language-Team: none\n"
@@ -41,7 +41,7 @@ msgstr ""
 #. type: Content of: <html><body><div><div><div><p>
 #: template.html:29
 msgid ""
-"<i>November 2026.</i> The development team is proud to present version 1.20 "
+"<i>January 2027.</i> The development team is proud to present version 1.20 "
 "of <cite><a href=\"/\">The&nbsp;Battle&nbsp;for&nbsp;Wesnoth</a></cite>!"
 msgstr ""
 
@@ -437,8 +437,8 @@ msgstr ""
 #. type: Content of: <html><body><div><div><div>
 #: template.html:160
 msgid ""
-"Copyright &#169; 2003&#8211;2026 by <a rel=\"author\" href=\"https://wiki."
-"wesnoth.org/Project\">The Battle for Wesnoth Project</a>"
+"Copyright &#169; 2003&#8211;2026 by <a rel=\"author\" href=\"https://"
+"wiki.wesnoth.org/Project\">The Battle for Wesnoth Project</a>"
 msgstr ""
 
 #. type: Content of: <html><body><div><div><div>

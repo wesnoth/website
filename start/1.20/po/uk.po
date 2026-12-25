@@ -7,7 +7,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"POT-Creation-Date: 2026-11-01 10:07-0600\n"
+"POT-Creation-Date: 2026-12-25 11:05-0600\n"
 "PO-Revision-Date: 2024-04-03 16:59+0300\n"
 "Last-Translator: Oleksii Okhrimenko(lexa04) <e-mail: ohrimale@gmail.com "
 "discord: amakri>\n"
@@ -53,7 +53,7 @@ msgstr "<span id=\"branding-sub\">Оновлення Драконічних Вт
 #| "<i>March 2024.</i> The development team is proud to present version 1.18 "
 #| "of <cite><a href=\"/\">The&nbsp;Battle&nbsp;for&nbsp;Wesnoth</a></cite>!"
 msgid ""
-"<i>November 2026.</i> The development team is proud to present version 1.20 "
+"<i>January 2027.</i> The development team is proud to present version 1.20 "
 "of <cite><a href=\"/\">The&nbsp;Battle&nbsp;for&nbsp;Wesnoth</a></cite>!"
 msgstr ""
 "<i>Березень 2024.</i> Команда розробників рада презентувати версію 1.18 для "
@@ -409,8 +409,8 @@ msgid ""
 "viewforum.php?f=23\">add-ons</a>"
 msgstr ""
 "<a href=\"https://forums.wesnoth.org/viewforum.php?f=9\">Створюйте</a> "
-"ілюстрації для основної гри чи користувацьких <a href=\"https://forums."
-"wesnoth.org/viewforum.php?f=23\">аддонів та модів</a>"
+"ілюстрації для основної гри чи користувацьких <a href=\"https://"
+"forums.wesnoth.org/viewforum.php?f=23\">аддонів та модів</a>"
 
 #. type: Content of: <html><body><div><div><ul><li>
 #: template.html:125
@@ -521,14 +521,14 @@ msgstr ""
 #: template.html:160
 #, fuzzy
 #| msgid ""
-#| "Copyright &#169; 2003&#8211;2024 by <a rel=\"author\" href=\"https://wiki."
-#| "wesnoth.org/Project\">The Battle for Wesnoth Project</a>"
+#| "Copyright &#169; 2003&#8211;2024 by <a rel=\"author\" href=\"https://"
+#| "wiki.wesnoth.org/Project\">The Battle for Wesnoth Project</a>"
 msgid ""
-"Copyright &#169; 2003&#8211;2026 by <a rel=\"author\" href=\"https://wiki."
-"wesnoth.org/Project\">The Battle for Wesnoth Project</a>"
+"Copyright &#169; 2003&#8211;2026 by <a rel=\"author\" href=\"https://"
+"wiki.wesnoth.org/Project\">The Battle for Wesnoth Project</a>"
 msgstr ""
-"Copyright &#169; 2003&#8211;2024 by <a rel=\"author\" href=\"https://wiki."
-"wesnoth.org/Project\">The Battle for Wesnoth Project</a>"
+"Copyright &#169; 2003&#8211;2024 by <a rel=\"author\" href=\"https://"
+"wiki.wesnoth.org/Project\">The Battle for Wesnoth Project</a>"
 
 #. type: Content of: <html><body><div><div><div>
 #: template.html:161
