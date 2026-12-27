@@ -55,7 +55,7 @@ msgid ""
 "<i>January 2027.</i> The development team is proud to present version 1.20 "
 "of <cite><a href=\"/\">The&nbsp;Battle&nbsp;for&nbsp;Wesnoth</a></cite>!"
 msgstr ""
-"<i>Novembre 2026.</i>Il team di sviluppo è orgoglioso di presentarvi la "
+"<i>Gennaio 2027.</i>Il team di sviluppo è orgoglioso di presentarvi la "
 "versione 1.20 di <cite><a href=\"/\">The&nbsp;Battle&nbsp;for&nbsp;Wesnoth</"
 "a></cite>!"
 
