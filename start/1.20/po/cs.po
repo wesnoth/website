@@ -1,6 +1,6 @@
 # Vladimír Slávik <slavik.vladimir@seznam.cz>, 2009 - 2012.
 # Martin Hrubý <hrubymar10@gmail.com>, 2019.
-# Michal Žejdl <lachim@emer.cz>, 2021, 2024, 2026
+# Michal Žejdl <lachim@emer.cz>, 2021, 2024, 2026, 2027
 # Petr Šlejhar (Septim) <septim@centrum.cz>, 2024.
 #
 msgid ""
@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Battle for Wesnoth\n"
 "Report-Msgid-Bugs-To: https://bugs.wesnoth.org/\n"
 "POT-Creation-Date: 2026-12-25 11:05-0600\n"
-"PO-Revision-Date: 2026-11-01 11:46+0100\n"
+"PO-Revision-Date: 2027-01-02 09:07+0100\n"
 "Last-Translator: Michal Žejdl <lachim@emer.cz>\n"
 "Language-Team: Czech https://wiki.wesnoth.org/CzechTranslation\n"
 "Language: cs\n"
@@ -43,16 +43,11 @@ msgstr "<span id=\"branding-sub\">uvádí Modré dálavy</span>"
 
 #. type: Content of: <html><body><div><div><div><p>
 #: template.html:29
-#, fuzzy
-#| msgid ""
-#| "<i>November 2026.</i> The development team is proud to present version "
-#| "1.20 of <cite><a href=\"/\">The&nbsp;Battle&nbsp;for&nbsp;Wesnoth</a></"
-#| "cite>!"
 msgid ""
 "<i>January 2027.</i> The development team is proud to present version 1.20 "
 "of <cite><a href=\"/\">The&nbsp;Battle&nbsp;for&nbsp;Wesnoth</a></cite>!"
 msgstr ""
-"<i>Listopad 2026.</i> Vývojový tým s hrdostí představuje verzi 1.20 hry "
+"<i>Leden 2027.</i> Vývojový tým s hrdostí představuje verzi 1.20 hry "
 "<cite><a href=\"/\">Bitva&nbsp;o&nbsp;Wesnoth</a></cite>!"
 
 #. type: Content of: <html><body><div><div><div><p>
